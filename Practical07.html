@@ -1,0 +1,60 @@
+<!-- Practical 7: Student registration form enhanced with HTML5 validation attributes -->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Portal - Validation</title>
+</head>
+
+<body>
+    <h1>Chitkara University - Student Registration Portal</h1>
+
+    <form>
+        <label for="fullname">Full Name:</label><br>
+        <input type="text" id="fullname" minlength="3" maxlength="50" required><br><br>
+
+        <label for="rollno">Roll Number (10 digits):</label><br>
+        <input type="text" id="rollno" pattern="[0-9]{10}" title="Enter a 10-digit roll number" required><br><br>
+
+        <label for="email">Email Address:</label><br>
+        <input type="email" id="email" required><br><br>
+
+        <label for="password">Password (6-16 characters):</label><br>
+        <input type="password" id="password" minlength="6" maxlength="16" required><br><br>
+
+        <label for="age">Age (16-30):</label><br>
+        <input type="number" id="age" min="16" max="30" required><br><br>
+
+        <label>Gender:</label><br>
+        <input type="radio" id="male" name="gender" required>
+        <label for="male">Male</label>
+        <input type="radio" id="female" name="gender">
+        <label for="female">Female</label>
+        <input type="radio" id="other" name="gender">
+        <label for="other">Other</label><br><br>
+
+        <label for="course">Select Course:</label><br>
+        <select id="course" required>
+            <option value="">-- Choose a Course --</option>
+            <option>B.Tech CSE</option>
+            <option>B.Tech ECE</option>
+            <option>BCA</option>
+            <option>MCA</option>
+        </select><br><br>
+
+        <label>Areas of Interest:</label><br>
+        <input type="checkbox" id="web">
+        <label for="web">Web Technologies</label><br>
+        <input type="checkbox" id="ml">
+        <label for="ml">Machine Learning</label><br>
+        <input type="checkbox" id="cyber">
+        <label for="cyber">Cybersecurity</label><br><br>
+
+        <button type="submit">Register</button>
+        <button type="reset">Reset</button>
+    </form>
+</body>
+
+</html>

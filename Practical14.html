@@ -1,0 +1,107 @@
+<!-- Practical 14: Responsive food menu using CSS Flexbox for alignment, spacing, direction, wrapping, and sizing -->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Menu - CSS Flexbox</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f9;
+            margin: 0;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: #1b365d;
+            color: #fff;
+            padding: 15px 20px;
+        }
+
+        .menu {
+            display: flex;
+            flex-direction: row;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: stretch;
+            gap: 15px;
+            padding: 20px;
+        }
+
+        .card {
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            flex: 1 1 220px;
+            max-width: 260px;
+            background-color: #fff;
+            border: 1px solid #ccc;
+            padding: 15px;
+        }
+
+        .card img {
+            width: 100%;
+            height: 150px;
+        }
+
+        .card-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-top: 1px solid #eee;
+            padding-top: 10px;
+        }
+
+        button {
+            background-color: #1b365d;
+            color: #fff;
+            border: none;
+            padding: 6px 12px;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Campus Cafe Menu</h1>
+        <span>Fresh &amp; Affordable Meals</span>
+    </header>
+
+    <main class="menu">
+        <div class="card">
+            <img src="https://www.w3schools.com/w3images/sandwich.jpg" alt="Classic Club Sandwich">
+            <h3>Classic Club Sandwich</h3>
+            <p>Toasted bread filled with fresh veggies, cheese, and herbs.</p>
+            <div class="card-footer">
+                <b>₹120</b>
+                <button>Order</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://www.w3schools.com/w3images/croissant.jpg" alt="French Butter Croissant">
+            <h3>French Butter Croissant</h3>
+            <p>Warm, flaky golden pastry baked fresh every morning.</p>
+            <div class="card-footer">
+                <b>₹95</b>
+                <button>Order</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://www.w3schools.com/w3images/cherries.jpg" alt="Fresh Cherry Bowl">
+            <h3>Fresh Cherry Bowl</h3>
+            <p>Chilled farm-fresh sweet cherries served as a healthy snack.</p>
+            <div class="card-footer">
+                <b>₹110</b>
+                <button>Order</button>
+            </div>
+        </div>
+    </main>
+</body>
+
+</html>

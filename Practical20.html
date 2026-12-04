@@ -1,0 +1,131 @@
+<!-- Practical 20: Identify and correct HTML5/CSS3 alignment, link, and syntax errors using Browser Developer Tools and validate code -->
+<!DOCTYPE html>
+<html lang="en">
+    
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chitkara University - Validated Portal</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f9;
+            color: #222222;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #1b365d;
+            color: #ffffff;
+            padding: 16px 24px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        nav a {
+            color: #ffffff;
+            text-decoration: none;
+            margin-left: 16px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        main {
+            max-width: 960px;
+            margin: 24px auto;
+            padding: 0 16px;
+        }
+
+        h2 {
+            color: #1b365d;
+            margin-bottom: 14px;
+        }
+
+        .card-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 16px;
+            margin-bottom: 24px;
+        }
+
+        .card {
+            flex: 1 1 280px;
+            background-color: #ffffff;
+            border: 1px solid #cccccc;
+            border-radius: 6px;
+            padding: 16px;
+        }
+
+        .card h3 {
+            color: #1b365d;
+            margin-bottom: 6px;
+        }
+
+        .info-box {
+            background-color: #ffffff;
+            border: 1px solid #cccccc;
+            border-radius: 6px;
+            padding: 16px;
+        }
+
+        footer {
+            background-color: #1b365d;
+            color: #ffffff;
+            text-align: center;
+            padding: 12px;
+            margin-top: 24px;
+            font-size: 14px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Chitkara University</h1>
+        <nav>
+            <a href="#courses">Courses</a>
+            <a href="#contact">Contact</a>
+            <a href="https://www.chitkara.edu.in" target="_blank" rel="noopener noreferrer">Official Site</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="courses">
+            <h2>Undergraduate Programs</h2>
+            <div class="card-grid">
+                <article class="card">
+                    <h3>B.Tech CSE</h3>
+                    <p>4-year undergraduate program in Computer Science and Engineering.</p>
+                </article>
+                <article class="card">
+                    <h3>B.Tech AI &amp; ML</h3>
+                    <p>Specialization in Artificial Intelligence and Machine Learning.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="contact" class="info-box">
+            <h2>Admissions &amp; Helpdesk</h2>
+            <p>Campus: Chandigarh-Patiala National Highway (NH-64), Punjab &bull; Email: admissions@chitkara.edu.in</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Chitkara University | Validated HTML5 &amp; CSS3</p>
+    </footer>
+</body>
+
+</html>

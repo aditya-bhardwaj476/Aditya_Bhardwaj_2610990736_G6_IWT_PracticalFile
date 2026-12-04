@@ -1,0 +1,108 @@
+<!-- Practical 10: Accessible student portal webpage using semantic HTML, meaningful labels, alt text, accessible forms, and keyboard navigation -->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accessible Student Portal - Chitkara University</title>
+    <style>
+        .skip-link {
+            position: absolute;
+            left: -999px;
+        }
+
+        .skip-link:focus {
+            position: static;
+        }
+
+        :focus {
+            outline: 3px solid #ff9800;
+        }
+    </style>
+</head>
+
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <header>
+        <h1>Chitkara University - Student Portal</h1>
+        <p>Aditya Bhardwaj | Roll No: 2610990736 | B.Tech CSE (Group G6)</p>
+    </header>
+
+    <nav aria-label="Primary Navigation">
+        <a href="#courses">Courses</a> |
+        <a href="#support">Helpdesk</a>
+    </nav>
+
+    <main id="main-content">
+
+        <section id="courses">
+            <h2>Current Semester Courses</h2>
+            <table border="1">
+                <caption>Registered subjects for B.Tech CSE</caption>
+                <tr>
+                    <th scope="col">Course Code</th>
+                    <th scope="col">Course Title</th>
+                    <th scope="col">Attendance</th>
+                </tr>
+                <tr>
+                    <td>26CSE0105</td>
+                    <td>Problem Solving using C Programming</td>
+                    <td>90%</td>
+                </tr>
+                <tr>
+                    <td>26CSE0108</td>
+                    <td>Introduction to Web Technologies</td>
+                    <td>88%</td>
+                </tr>
+                <tr>
+                    <td>26CSE0110</td>
+                    <td>Operating Systems</td>
+                    <td>87%</td>
+                </tr>
+            </table>
+        </section>
+
+        <section id="support">
+            <h2>Student Support Form</h2>
+            <form>
+                <fieldset>
+                    <legend>Submit Query</legend>
+
+                    <label for="name">Full Name:</label><br>
+                    <input type="text" id="name" required><br><br>
+
+                    <label for="email">University Email:</label><br>
+                    <input type="email" id="email" required><br><br>
+
+                    <label for="category">Issue Category:</label><br>
+                    <select id="category" required>
+                        <option value="">-- Choose an Option --</option>
+                        <option>Attendance Record</option>
+                        <option>Class Timetable</option>
+                        <option>Portal Accessibility</option>
+                    </select><br><br>
+
+                    <label>Preferred Contact:</label><br>
+                    <input type="radio" id="c-email" name="contact">
+                    <label for="c-email">Email</label>
+                    <input type="radio" id="c-phone" name="contact">
+                    <label for="c-phone">Phone Call</label><br><br>
+
+                    <label for="msg">Query Description:</label><br>
+                    <textarea id="msg" required></textarea><br><br>
+
+                    <button type="submit">Submit</button>
+                    <button type="reset">Reset</button>
+                </fieldset>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        &copy; 2026 Chitkara University | Support: <a href="mailto:support@chitkara.edu.in">support@chitkara.edu.in</a>
+    </footer>
+</body>
+
+</html>

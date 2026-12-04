@@ -1,0 +1,31 @@
+Practical 1: Client-Server Architecture and Observing HTTP Requests/Responses using Browser DevTools
+
+1. Client-Server Architecture:-
+- Client-Server Architecture is a computing model where a Client (such as a web browser) requests resources, and a Server processes the request and sends back a response over a network using HTTP/HTTPS.
+- Client: The user's browser (e.g., Chrome) that sends requests and displays the webpage.
+- Server: A remote system that stores website files/data and responds to client requests.
+
+Working:
+- The user enters a URL in the browser.
+- The browser sends an HTTP Request (such as GET) to the server.
+- The server processes the request and sends back an HTTP Response (status code + HTML/CSS/JS files).
+- The browser renders the webpage on the screen.
+
+
+2. Observing HTTP Requests and Responses in Browser DevTools:-
+
+- Open Google Chrome or Microsoft Edge and press F12 (or right-click → Inspect) to open Developer Tools.
+- Click the Network tab.
+- Reload the webpage (Ctrl + R) to record network activity.
+- Click on the main page request and open the Headers tab to inspect:
+    i. General: Request URL, Request Method (GET/POST), and Status Code (200 OK, 404 Not Found).
+    ii. Request Headers: Information sent by the browser (Host, User-Agent).
+    iii. Response Headers: Information sent by the server (Content-Type, Content-Length, Server).
+- Click the Response or Preview tab to view the HTML/data returned by the server.
+
+3. Sample Observation (example.com):-
+- Request URL: https://example.com/
+- Request Method: GET
+- Status Code: 200 OK
+- Response Header (Content-Type): text/html; charset=UTF-8
+- Response Body: <!doctype html><html>...</html>

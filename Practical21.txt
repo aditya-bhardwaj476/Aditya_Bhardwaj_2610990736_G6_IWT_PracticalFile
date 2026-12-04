@@ -1,0 +1,11 @@
+1. Cross-Browser & Screen-Size Testing (Issues Found)
+Testing the event webpage in Chrome, Firefox, Edge, and Safari across mobile (360px), tablet (768px), and desktop (1280px) viewports in Browser DevTools revealed the following issues:
+    Multiple Render-Blocking CSS Files: Linking separate reset.css, layout.css, and theme.css files caused extra HTTP round-trips and delayed First Contentful Paint (FCP).
+    Safari & Legacy Browser CSS Compatibility: backdrop-filter on the header failed in Safari without the -webkit-backdrop-filter prefix, and unprefixed/unconstrained flex items overflowed horizontally on 360px screens.
+    Unoptimized Images & Layout Shift (CLS): Large banner and gallery images loaded eagerly without width/height attributes, slowing mobile load time and causing page jumps while loading.
+    Media Codec & Auto-Preload Issues: Single-format media tags lacked fallback <source> formats across browsers, and default video/audio preloading downloaded megabytes of media before user interaction.
+
+2. Optimizations Applied
+    CSS Optimization: Consolidated all styles into a single clean stylesheet to cut HTTP requests, removed unused selectors, and added -webkit- vendor prefixes and max-width: 100% rules.
+    Image Optimization: Used <picture> for responsive banner delivery, added loading="lazy" and decoding="async" on gallery images, and defined explicit width and height attributes to prevent Cumulative Layout Shift (CLS).
+    Media Optimization: Configured preload="metadata" with a poster attribute on <video>, set preload="none" on <audio>, and included dual <source> formats (.mp4/.ogg and .mp3/.ogg) for cross-browser playback.
