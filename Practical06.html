@@ -1,0 +1,48 @@
+<!-- Practical 6: College student registration portal using HTML5 form elements -->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Portal</title>
+</head>
+
+<body>
+    <h1>Student Registration Portal</h1>
+
+    <form>
+        <label for="fullname">Full Name:</label><br>
+        <input type="text" id="fullname" name="fullname"><br><br>
+
+        <label for="password">Password:</label><br>
+        <input type="password" id="password" name="password"><br><br>
+
+        Gender:<br>
+        <input type="radio" id="male" name="gender" value="male">
+        <label for="male">Male</label>
+        <input type="radio" id="female" name="gender" value="female">
+        <label for="female">Female</label><br><br>
+
+        <label for="course">Course:</label><br>
+        <select id="course" name="course">
+            <option value="btech-cse">B.Tech CSE</option>
+            <option value="btech-ece">B.Tech ECE</option>
+            <option value="bca">BCA</option>
+        </select><br><br>
+
+        Interests:<br>
+        <input type="checkbox" id="web" name="interests" value="web">
+        <label for="web">Web Technologies</label>
+        <input type="checkbox" id="ml" name="interests" value="ml">
+        <label for="ml">Machine Learning</label><br><br>
+
+        <label for="address">Address:</label><br>
+        <textarea id="address" name="address" rows="4" cols="30"></textarea><br><br>
+
+        <button type="submit">Register</button>
+        <button type="reset">Reset</button>
+    </form>
+</body>
+
+</html>

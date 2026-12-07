@@ -1,0 +1,20 @@
+Practical 22: Deploy a tested and optimized static website on GitHub Pages. Create and configure the repository, upload the required website files.
+
+
+1. Prepare and Verify Website Files:
+Main entry file must be named index.html
+Organize your validated, optimized index.html, stylesheets, and media assets in a single project folder. Confirm all internal links and asset paths use relative paths.
+
+2. Create a Public GitHub Repository:
+Public visibility is required for free GitHub Pages
+Sign in to GitHub, click + in the top-right corner, and select New repository. Enter a repository name (such as iwt-portfolio), select Public, optionally check Add a README file, and click Create repository.
+
+3. Upload the Website Files:
+Open your new repository, click Add file, and choose Upload files. Drag and drop index.html along with all supporting files into the upload box, write a short commit message, and click Commit changes.
+
+4. Configure and Enable GitHub Pages:
+Go to the repository Settings tab and select Pages in the left sidebar. Under Build and deployment, set Source to Deploy from a branch, select the main branch and / (root) folder, and click Save.
+
+5. Verify the Live Deployment:
+Initial build takes 1 to 2 minutes
+Refresh the Pages settings screen until your live URL appears. Open the link and verify in Browser DevTools (F12) that all assets load cleanly on desktop and mobile screens.

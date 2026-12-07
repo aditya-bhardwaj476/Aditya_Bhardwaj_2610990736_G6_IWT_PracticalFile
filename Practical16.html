@@ -1,0 +1,149 @@
+<!-- Practical 16: Webpage demonstrating CSS pseudo-classes and pseudo-elements (::before and ::after) -->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pseudo-Classes &amp; Pseudo-Elements - Practical 16</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f9;
+            color: #222;
+            margin: 20px;
+        }
+
+        header {
+            background-color: #1b365d;
+            color: #fff;
+            padding: 15px;
+            text-align: center;
+        }
+
+        section {
+            background-color: #fff;
+            border: 1px solid #ccc;
+            padding: 15px;
+            margin-top: 15px;
+        }
+
+        h2::before {
+            content: "▪ ";
+            color: #ff9800;
+        }
+
+        blockquote {
+            background-color: #e8f1fb;
+            padding: 10px;
+            border-left: 4px solid #1b365d;
+            font-style: italic;
+        }
+
+        blockquote::before {
+            content: "“";
+            font-weight: bold;
+        }
+
+        blockquote::after {
+            content: "”";
+            font-weight: bold;
+        }
+
+        li {
+            padding: 6px;
+        }
+
+        li:first-child {
+            font-weight: bold;
+        }
+
+        li:nth-child(even) {
+            background-color: #f4f6f9;
+        }
+
+        .new::after {
+            content: " NEW";
+            color: #d32f2f;
+            font-size: 12px;
+            font-weight: bold;
+        }
+
+        a {
+            color: #1b365d;
+            text-decoration: none;
+        }
+
+        a:hover {
+            color: #d32f2f;
+            text-decoration: underline;
+        }
+
+        a::after {
+            content: " ↗";
+        }
+
+        label.required::after {
+            content: " *";
+            color: #d32f2f;
+        }
+
+        input:focus {
+            outline: none;
+            border: 2px solid #1b365d;
+            background-color: #eef4fa;
+        }
+
+        button {
+            background-color: #1b365d;
+            color: #fff;
+            border: none;
+            padding: 8px 14px;
+        }
+
+        button:hover {
+            background-color: #27497a;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>CSE Department Notice Board</h1>
+        <p>Chitkara University | Academic Updates &amp; Resources</p>
+    </header>
+
+    <section>
+        <h2>Thought of the Day</h2>
+        <blockquote>Clean code always looks like it was written by someone who cares.</blockquote>
+    </section>
+
+    <section>
+        <h2>Latest Notices</h2>
+        <ul>
+            <li class="new">IWT Practical File evaluation scheduled for next week.</li>
+            <li class="new">Workshop on Git and GitHub on Friday at 2:00 PM.</li>
+            <li>Mid-semester coding assignment submission deadline extended.</li>
+            <li>Updated lab timetable uploaded on the student portal.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Study Resources</h2>
+        <p>
+            <a href="https://developer.mozilla.org/en-US/docs/Web/CSS/Pseudo-classes">MDN CSS Pseudo-classes Guide</a><br>
+            <a href="https://developer.mozilla.org/en-US/docs/Web/CSS/Pseudo-elements">MDN CSS Pseudo-elements Guide</a>
+        </p>
+    </section>
+
+    <section>
+        <h2>Subscribe for Alerts</h2>
+        <form>
+            <label for="email" class="required">Student Email:</label><br>
+            <input type="email" id="email" required><br><br>
+            <button type="submit">Subscribe</button>
+        </form>
+    </section>
+</body>
+
+</html>
